@@ -1,5 +1,5 @@
-# QiBi
-is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku/androidbible/).
+# Welcome to QiBi
+QiBi is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku/androidbible/).
 ***
 This page is under construction.
 ## FAQ
