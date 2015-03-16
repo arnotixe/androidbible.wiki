@@ -8,15 +8,17 @@ This page is under construction.
 * **Where on my Android device are the bibles stored?** Usually in /storage/bible/yes/
 * **My bible versions show up twice on the Versions List!?** This could happen if the server .yes file has the same name as one of your local bibles. Solution: rename your local file (but keep the .yes extension).
 * **The language for the bible is wrong!** This could happen if you install the bible from a local file, because Android does not support all historic languages. Solution: install the bible from a versions server.
+
 ## Known issues
-* On Android 4.1.2, the Split switch can get stuck in ON position if enabling Split but then Cancelling the dialog. 
+* On Android 4.1.2, the Split switch will get stuck in ON position if enabling Split but then Cancelling the dialog. This is cosmetic only and will reset after enabling split and then disabling it.
 * The Navigation view resets to Book selection when switching between Landscape and Portrait.
 * The Navigation view looks funny on small screens. Work is underway to make it 11x6 rows to better fit the display.
 * Z order is wrong when sliding in the menu while a verse is selected. The "Bible" entry of the slide-in menu is hidden below the top menu.
 * The email link in credit and help pages is broken
 * Too many permissions are asked out. Probably need only file and internet access(?)
-* Offline help
+* Offline help/user's guide
 * Some languages have incomplete UI
+
 ## Wishlist
 * Choose between left or right hand navigation
 * Button for switching upper and lower bibles
