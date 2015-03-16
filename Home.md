@@ -17,6 +17,7 @@ QiBi is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku
 * Too many permissions are asked out. Probably need only file and internet access(?)
 * Offline help/user's guide
 * Some languages have incomplete UI
+* The app crashes on malformed cross-references. Not good.
 
 ## Wishlist
 * Choose between left or right hand navigation
