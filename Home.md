@@ -9,7 +9,7 @@ QiBi is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku
 * **The language for the bible is wrong!** This could happen if you install the bible from a local file, because Android does not support all historic languages. Solution: install the bible from a versions server.
 
 ## Known issues
-* On **Nexus 7 with Android 5**.0.2+, installing QiBi with Operating System language set to other than English, could actually **CRASH THE OPERATING SYSTEM!** This is most likely an Android bug, and it has been reported. No bug in applications should be able to do this. Specifically, it causes the device to reboot, and as soon it has started, it boots again. Until factory reset. Very sorry for those of you who have experienced this, we're working on a solution.
+* On **Nexus 7 with Android 5**.0.2+, installing QiBi with Operating System language set to other than English, could actually **CRASH THE OPERATING SYSTEM!** This is most likely an Android bug, and it has been reported. No bug in applications should be able to do this. Specifically, it causes the device to reboot, and as soon it has started, it boots again. Until factory reset. Very sorry for those of you who have experienced this; we've published an update to work around the problem.
 * On Android 4.1.2, the Split switch will get stuck in ON position if enabling Split but then Cancelling the dialog. This is cosmetic only and will reset after enabling split and then disabling it.
 * The Navigation view resets to Book selection when switching between Landscape and Portrait.
 * The Navigation view looks funny on small screens. Work is underway to make it 11x6 rows to better fit the display.
