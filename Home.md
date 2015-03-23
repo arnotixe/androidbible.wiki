@@ -2,7 +2,7 @@
 QiBi is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku/androidbible/).
 ***
 ## FAQ
-* **There are no bibles included with the app!?** To avoid copyright issues, no translations are included. Please top the top-left menu or slide in from left, select Settings, select Usage and URL for bible versions. Try "Qibi", "yuku" or another server name.
+* **There are no bibles included with the app!?** To avoid copyright issues, no translations are included. Please top the top-left menu or slide in from left, select Settings, select Usage and URL for bible versions. Try "Qibi", "yuku" or another server name to fetch a list of translations. Then go to Menu, Settings and Manage Versions to download some.
 * **I want audio as well!** No audio can be reproduced with QiBi, and there are _no plans for implementing it_. Please head over to [jw.org (22+ languages with audio)](http://www.jw.org/en/publications/bible/nwt/books/), [bible.is](http://www.bible.is/ENGWEB/Matt/6/D) or [bible.com](https://www.bible.com/bible/12/gen.1.asv) for audio versions
 * **I want to build my own Bible versions server!** Very good. Have a look [here](https://github.com/arnotixe/androidbible/tree/bvserver/bvserver/).
 * **Where on my Android device are the bibles stored?** Usually in /storage/bible/yes/
