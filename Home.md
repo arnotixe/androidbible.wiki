@@ -9,18 +9,23 @@ QiBi is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku
 * **The language for the bible is wrong!** This could happen if you install the bible from a local file, because Android does not support all historic languages. Solution: install the bible from a versions server.
 
 ## Known issues
+* On **Nexus 7 with Android 5**.0.2+, installing QiBi with Operating System language set to other than English, could actually **CRASH THE OPERATING SYSTEM!** This is most likely an Android bug, and it has been reported. No bug in applications should be able to do this. Specifically, it causes the device to reboot, and as soon it has started, it boots again. Until factory reset. Very sorry for those of you who have experienced this, we're working on a solution.
 * On Android 4.1.2, the Split switch will get stuck in ON position if enabling Split but then Cancelling the dialog. This is cosmetic only and will reset after enabling split and then disabling it.
 * The Navigation view resets to Book selection when switching between Landscape and Portrait.
 * The Navigation view looks funny on small screens. Work is underway to make it 11x6 rows to better fit the display.
 * Z order is wrong when sliding in the menu while a verse is selected. The "Bible" entry of the slide-in menu is hidden below the top menu.
+* When a verse is selected, tapping the book name does not behave as expected.
 * The email link in credit and help pages is broken
 * Too many permissions are asked out. Probably need only file and internet access(?)
 * Offline help/user's guide
 * Some languages have incomplete UI
 * The app crashes on malformed cross-references. Not good.
+* On Android 4.1.2 (maybe other levels as well), the Shuar "n" with underline bridging to the next letter is not supported in Roboto font.
+
 
 ## Wishlist
 * Choose between left or right hand navigation
 * Button for switching upper and lower bibles
 * Option for setting background color of selected verses
+* Make Footnotes window the same style as crossreferences
 * Please write to arnotixe@gmail.com if you have other wishes for future releases.
