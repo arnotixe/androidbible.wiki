@@ -27,6 +27,7 @@ QiBi is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku
 ## Wishlist
 * Search should try alternative spellings, maybe as last priority. Now, things like "Bẹ’er-Sjẹba" and "Nuja̱i̱ " are hard to find, since android doesn't have methods for inputting "ẹ" or "a̱i̱"... éèẹë etc should be searchable with normal "e".
 * Choose between left or right hand navigation
+* Different color for footnote and crossref markers
 * Button for switching upper and lower bibles
 * Option for setting background color of selected verses
 * Make Footnotes window the same style as crossreferences
