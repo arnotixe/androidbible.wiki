@@ -10,7 +10,7 @@ QiBi is taken from yukuyuku's excellent [androidbible](https://github.com/yukuku
 * **Where on my Android device are the bibles stored?** Usually in /storage/bible/yes/
 * **My bible versions show up twice on the Versions List!?** This could happen if the server .yes file has the same name as one of your local bibles. Solution: rename your local file (but keep the .yes extension).
 * **The language for the bible is wrong!** This could happen if you install the bible from a local file, because Android does not support all historic languages. Solution: install the bible from a versions server.
-* **I want to sync/save/retrieve my bookmarks.** Sorry but that is not a function in QiBi and it will not be implemented. You could install QuickBible instead, it's got those functions and many more.
+* **I want to sync/save/retrieve my bookmarks.** Sorry but that is not a function in QiBi and it will not be implemented. You could install [QuickBible](https://play.google.com/store/apps/details?id=yuku.alkitab.kjv&hl=en) instead, it's got those functions and many more.
 
 ## Known issues
 * On **Nexus 7 with Android 5**.0.2+, installing QiBi with Operating System language set to other than English, could actually **CRASH THE OPERATING SYSTEM!** This is most likely an Android bug, and it has been reported. No bug in applications should be able to do this. Specifically, it causes the device to reboot, and as soon it has started, it boots again. Until factory reset. Very sorry for those of you who have experienced this; we've published an update to work around the problem.
